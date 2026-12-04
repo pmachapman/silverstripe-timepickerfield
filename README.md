@@ -7,7 +7,7 @@ A time picker field based on jQuery UI Timepicker By François Gélinas
 Requirements
 --------
 
-SilverStripe 5
+SilverStripe 6
 
 Usage
 --------
